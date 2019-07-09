@@ -1,0 +1,3 @@
+All credit due to [original author](http://iain.cx/), and no ill will towards their contribution. In fact, this repository exists as a means to provide a reliable mirror in cases when [the original site](http://nssm.cc) is down.
+
+I have made ZERO effort to modify or claim any of the efforts made by the original author and/or additional contributors. This repository is a simple clone from the [gitweb](http://git.nssm.cc/?p=nssm.git) repository.
